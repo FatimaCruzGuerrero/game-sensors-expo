@@ -1,50 +1,47 @@
-# Welcome to your Expo app 👋
+# 🍓 Berry Forest
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Un juego móvil de recolección con estética **Pixel Art Cozy**. Atrapa tantas fresas y flores como puedas en tu canasta, ¡pero cuidado con los arbustos espinosos!
 
-## Get started
+---
 
-1. Install dependencies
+## Vista Previa del Juego
 
-   ```bash
-   npm install
-   ```
+| Menú Principal | Gameplay |
+| :---: | :---: |
+| <img src="./assets/screenshots/menu.jpeg" width="250" /> | <img src="./assets/screenshots/gameplay.jpeg" width="250" /> |
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## Características
 
-In the output, you'll find options to open the app in a
+- **Estética Relajante:** Paleta de colores pastel y pixel art
+- **Control por Movimiento:** Utiliza el acelerómetro de tu dispositivo para mover la canasta.
+- **Sistema de Puntuación:** Guarda tu mejor récord de forma local.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Tecnologías Utilizadas
 
-## Get a fresh project
+- [React Native](https://reactnative.dev/)
+- [Expo](https://expo.dev/) (Acelerómetro & Sensores)
+- [Expo Router](https://docs.expo.dev/router/introduction/) (Navegación basada en archivos)
+- [AsyncStorage](https://react-native-async-storage.github.io/async-storage/) (Guardado de High Score)
 
-When you're ready, run:
+---
 
+## Cómo Empezar
+
+### 1. Clonar e Instalar
 ```bash
-npm run reset-project
+# Instala las dependencias
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 2. Ejecutar el Proyecto
 
-## Learn more
+```bash
+# Inicia el servidor de Expo
+npx expo start
+```
+En la terminal, escanea el código QR con la app Expo Go (Android) o la cámara (iOS) para probarlo directamente en tu celular y usar el sensor de movimiento.
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
